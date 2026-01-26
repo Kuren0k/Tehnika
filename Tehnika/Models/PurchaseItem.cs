@@ -1,6 +1,6 @@
 ﻿namespace Tehnika.Models;
 
-public class PurchaseItem
+public class PurchaseItem 
 {
     public int Id { get; set; }
     public string ItemName { get; set; }

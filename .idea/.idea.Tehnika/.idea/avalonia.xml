@@ -3,6 +3,8 @@
   <component name="AvaloniaProject">
     <option name="projectPerEditor">
       <map>
+        <entry key="Tehnika/App.axaml" value="Tehnika/Tehnika.csproj" />
+        <entry key="Tehnika/MainWindowViewModel.axaml" value="Tehnika/Tehnika.csproj" />
         <entry key="Tehnika/Views/MainWindow.axaml" value="Tehnika/Tehnika.csproj" />
       </map>
     </option>

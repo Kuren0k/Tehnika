@@ -8,14 +8,37 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4ad1ab98-8999-43b2-875e-772f79b6c7d8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Tehnika/.idea/avalonia.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Tehnika/.idea/avalonia.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Tehnika/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Tehnika/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/App.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/App.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/Models/PurchaseItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/Models/PurchaseItem.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/Models/purchases.json" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/purchases.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/Tehnika.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/Tehnika.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/ViewModels/MainWindowViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/ViewModels/MainWindowViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/Views/MainWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/Views/MainWindow.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Avalonia/resources" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Avalonia/resources" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Debug/net9.0/Tehnika.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/Tehnika.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Tehnika.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/Tehnika.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Tehnika.csproj.nuget.g.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/Tehnika.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/Tehnika.csproj.nuget.g.targets" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tehnika/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/Tehnika/obj/rider.project.restore.info" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DpaMonitoringSettings">
+    <option name="firstShow" value="false" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -34,6 +57,7 @@
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Tehnika/Models/PurchaseItem.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Tehnika/ViewLocator.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Tehnika/ViewModels/BaseVM.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Tehnika/ViewModels/PurchaseItemVM.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -48,6 +72,7 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;.NET Project.Tehnika.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
@@ -94,6 +119,16 @@
       <updated>1768887452457</updated>
       <workItem from="1768887453993" duration="2367000" />
       <workItem from="1768889860220" duration="28000" />
+      <workItem from="1769140039868" duration="919000" />
+      <workItem from="1769140982289" duration="98000" />
+      <workItem from="1769141090176" duration="810000" />
+      <workItem from="1769141914174" duration="90000" />
+      <workItem from="1769142013341" duration="109000" />
+      <workItem from="1769142158206" duration="1058000" />
+      <workItem from="1769385028940" duration="38000" />
+      <workItem from="1769402621088" duration="1616000" />
+      <workItem from="1769405651433" duration="20000" />
+      <workItem from="1769405738220" duration="10000" />
     </task>
     <servers />
   </component>

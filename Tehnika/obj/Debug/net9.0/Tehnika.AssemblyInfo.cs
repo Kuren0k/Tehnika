@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tehnika")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c9de63a91319fa1d14fa433ddf14ef113eec2a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tehnika")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tehnika")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
